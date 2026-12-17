@@ -20,18 +20,18 @@ Every assignment built inside this repository runs on its own isolated live page
 
 | Assignment Name | Description | Live Preview URL |
 | :--- | :--- | :--- |
-| **📝 Assignment 01** | Core Module 01 Implementation | [View Assignment 01](https://asad694.github.io/Saylani-Modern_Web_App/Assignment/assignment-01/index.html) |
-| **📝 Assignment 02** | Advanced Logic & Formatting | [View Assignment 02](https://asad694.github.io/Saylani-Modern_Web_App/Assignment/assignment-02/index.html) |
-| **📝 Assignment 03** | Photography Website | [View Assignment 03](https://asad694.github.io/Saylani-Modern_Web_App/Assignment/assignment-03/index.html) |
-| **📝 Assignment 04** | Table Tasks | [View Assignment 04](https://asad694.github.io/Saylani-Modern_Web_App/Assignment/assignment-04/index.html) |
-| **📝 Assignment 05** | Food-Website | [View Assignment 05](https://asad694.github.io/Saylani-Modern_Web_App/Assignment/assignment-05/index.html) |
-| **📝 Assignment 06** | Form Tasks | [View Assignment 06](https://asad694.github.io/Saylani-Modern_Web_App/Assignment/assignment-06/index.html) |
-| **📝 Assignment 07** | Flexbox Cards Tasks | [View Assignment 07](https://asad694.github.io/Saylani-Modern_Web_App/Assignment/assignment-07/index.html) |
-| **📝 Assignment 08** | Navbar Tasks | [View Assignment 08](https://asad694.github.io/Saylani-Modern_Web_App/Assignment/assignment-08/index.html) |
-| **📝 Assignment 09** | Login Pages | [View Assignment 09](https://asad694.github.io/Saylani-Modern_Web_App/Assignment/assignment-09/index.html) |
-| **📝 Assignment 10** | Photon Website Page | [View Assignment 10](https://asad694.github.io/Saylani-Modern_Web_App/Assignment/assignment-10/index.html) |
-| **📝 Assignment 11** | Youtube Landing Page | [View Assignment 11](https://asad694.github.io/Saylani-Modern_Web_App/Assignment/assignment-11/index.html) |
-| **📝 Assignment 12** | BUILDREAM Website | [View Assignment 12](https://asad694.github.io/Saylani-Modern_Web_App/Assignment/assignment-12/index.html) |
+| **📝 Assignment 01** | Core Module 01 Implementation | [View Assignment 01](https://asad694.github.io/Saylani-Modern_Web_App/HTML_CSS/Assignments/assignment-01/index.html) |
+| **📝 Assignment 02** | Advanced Logic & Formatting | [View Assignment 02](https://asad694.github.io/Saylani-Modern_Web_App/HTML_CSS/Assignments/assignment-02/index.html) |
+| **📝 Assignment 03** | Photography Website | [View Assignment 03](https://asad694.github.io/Saylani-Modern_Web_App/HTML_CSS/Assignments/assignment-03/index.html) |
+| **📝 Assignment 04** | Table Tasks | [View Assignment 04](https://asad694.github.io/Saylani-Modern_Web_App/HTML_CSS/Assignments/assignment-04/index.html) |
+| **📝 Assignment 05** | Food-Website | [View Assignment 05](https://asad694.github.io/Saylani-Modern_Web_App/HTML_CSS/Assignments/assignment-05/index.html) |
+| **📝 Assignment 06** | Form Tasks | [View Assignment 06](https://asad694.github.io/Saylani-Modern_Web_App/HTML_CSS/Assignments/assignment-06/index.html) |
+| **📝 Assignment 07** | Flexbox Cards Tasks | [View Assignment 07](https://asad694.github.io/Saylani-Modern_Web_App/HTML_CSS/Assignments/assignment-07/index.html) |
+| **📝 Assignment 08** | Navbar Tasks | [View Assignment 08](https://asad694.github.io/Saylani-Modern_Web_App/HTML_CSS/Assignments/assignment-08/index.html) |
+| **📝 Assignment 09** | Login Pages | [View Assignment 09](https://asad694.github.io/Saylani-Modern_Web_App/HTML_CSS/Assignments/assignment-09/index.html) |
+| **📝 Assignment 10** | Photon Website Page | [View Assignment 10](https://asad694.github.io/Saylani-Modern_Web_App/HTML_CSS/Assignments/assignment-10/index.html) |
+| **📝 Assignment 11** | Youtube Landing Page | [View Assignment 11](https://asad694.github.io/Saylani-Modern_Web_App/HTML_CSS/Assignments/assignment-11/index.html) |
+| **📝 Assignment 12** | BUILDREAM Website | [View Assignment 12](https://asad694.github.io/Saylani-Modern_Web_App/HTML_CSS/Assignments/assignment-12/index.html) |
 
 ---
 
